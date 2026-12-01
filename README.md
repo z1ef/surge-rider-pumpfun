@@ -24,7 +24,7 @@ Both engines skip coins the creator has sold from, wait 150 slots after an exit 
 
 ## Dev result
 
-On the kit's frozen dev window (local grade, `node cli/makefun.mjs grade-local --driver process`): net PnL −0.024 SOL, 90 round trips over 52 coins, max drawdown 1.11%. For comparison, the kit's momentum pilot loses −9.39 SOL on the same window and the only other entry so far scored −3.64 SOL: on this data the winning move is to lose almost nothing while staying above the 20-coin bar, and let the few graduation runners decide the sign.
+On the kit's frozen dev window (local grade, `node cli/makefun.mjs grade-local --driver process`): net PnL −0.049 SOL, 93 round trips over 52 coins (184 fills), max drawdown 1.02%, guardrails met, two executions reproduced byte for byte. For comparison, the kit's momentum pilot loses −9.39 SOL on the same window and the only other entry so far scored −3.64 SOL: on this data the winning move is to lose almost nothing while staying above the 20-coin bar, and let the few graduation runners decide the sign.
 
 ---
 
